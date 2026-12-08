@@ -6,7 +6,14 @@ pipeline {
     HOST_PORT = '5000'
   }
   stages {
-    stage('Checkout') { steps { checkout scm } }
+    
+stage('Checkout') {
+    steps {
+        git branch: 'main',
+            url: 'https://github.com/prabhat-majhi/TaskFlow-To-Do-App.git'
+    }
+}
+
     stage('Python Validation') {
       steps {
         sh '''
