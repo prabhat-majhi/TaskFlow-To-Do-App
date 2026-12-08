@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>TaskFlow</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+    <aside><a class="brand">✓ taskflow</a><small>WORKSPACE</small>
+        <div class="nav">▦ &nbsp; My tasks</div>
+        <div class="quote"><b>Small steps, big wins.</b>
+            <p>Keep your focus on what matters today.</p>
+        </div><label>● &nbsp; All changes saved</label>
+    </aside>
+    <main>
+        <header>
+            <div><small>YOUR PERSONAL WORKSPACE</small>
+                <h1>Good things take <em>focus.</em></h1>
+            </div><time id="today"></time>
+        </header>
+        <section class="stats">
+            <article>Total tasks<strong id="total">0</strong><small>Everything on your list</small></article>
+            <article>Completed<strong id="completed">0</strong><small>You made progress!</small></article>
+            <article>Remaining<strong id="remaining">0</strong><small>One step at a time</small></article>
+        </section>
+        <section class="panel">
+            <div class="heading">
+                <div><small>TASK MANAGER</small>
+                    <h2>Your tasks</h2>
+                </div><span>● LIVE LIST</span>
+            </div>
+            <form id="form"><b>＋</b><input id="task" maxlength="180" placeholder="What needs to get done?"
+                    required><button>Add task ＋</button></form>
+            <nav>
+                <div><button class="active" data-filter="all">All <i id="count">0</i></button><button
+                        data-filter="pending">Pending</button><button data-filter="completed">Completed</button></div>
+                <small>Click the circle to complete</small>
+            </nav>
+            <div id="list"></div>
+            <footer><span id="summary">0 tasks</span><span>Made for your momentum</span></footer>
+        </section>
+        <center>FOCUS ON PROGRESS, NOT PERFECTION.</center>
+    </main>
+    <div id="toast"></div>
+    <script src="/static/app.js"></script>
+</body>
+
+</html>
